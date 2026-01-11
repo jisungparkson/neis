@@ -1,0 +1,5 @@
+{
+  "name": "NEIS Behavior Opinion Generator",
+  "description": "A spreadsheet-style tool for teachers to generate and manage Student Behavioral Characteristics and Comprehensive Opinions for NEIS using Gemini AI, with real-time byte counting.",
+  "requestFramePermissions": []
+}
